@@ -1,0 +1,21 @@
+# Build output
+target/
+out/
+*.class
+
+# NetBeans
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+
+# Other IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Solutions saved by the program
+LU_Solution*.txt
